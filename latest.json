@@ -1,0 +1,19 @@
+{
+    "schema":  1,
+    "app":  "jamily-flame",
+    "platform":  "windows",
+    "latest_version":  "1.0",
+    "published":  "2026-12-04",
+    "notes":  [
+                  "Watch two Twitch streams side by side, with a crossfader to mix their audio. Drag any channel into Main or Second.",
+                  "Never lose a watch streak: Jamily Flame times your 5 minutes on each stream and shows your streak number by the streamer\u0027s name.",
+                  "Ads get muted and covered. If Main hits an ad, the streams swap so you keep watching, then swap back when it ends (Settings -\u003e Swap streams during ads).",
+                  "Channel Points bonuses are claimed for you.",
+                  "Rotation moves through your live channels and warns you before switching if a watch goal isn\u0027t met yet.",
+                  "Updates itself: new versions install when you close Jamily Flame (Settings -\u003e Updates).",
+                  "First run: Windows may say \"Windows protected your PC\". Click More info, then Run anyway."
+              ],
+    "notes_url":  "https://github.com/alacajam/jamily-flame-updates/releases/tag/v1.0",
+    "download_url":  "https://github.com/alacajam/jamily-flame-updates/releases/download/v1.0/Jamily-Flame-1.0-Setup.exe",
+    "sha256":  "63b8126164108595cbe56f9a2186e5c577498074f664447259120247d9bfce23"
+}
