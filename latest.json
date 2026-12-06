@@ -2,15 +2,15 @@
     "schema":  1,
     "app":  "jamily-flame",
     "platform":  "windows",
-    "latest_version":  "1.0.1",
-    "published":  "2026-12-05",
+    "latest_version":  "1.0.2",
+    "published":  "2026-12-06",
     "notes":  [
-                  "Vertical monitor layout: put Jamily Flame on a tall screen and the streams stack. Main gets a full-width video, with the channel\u0027s About (bio, links and panels) on the left and a tall chat on the right. Second sits below with its chat beside it.",
-                  "Chat size: Ctrl + and Ctrl - make both chats bigger or smaller, and Ctrl 0 resets them. The streams stay the same size, and the app remembers your chat size.",
-                  "Twitch\u0027s banners at the top of chat (leaderboards, drops, pinned and highlight cards) are hidden, so they no longer cover the messages.",
-                  "Fixed: pausing and playing quickly no longer makes the stream jump to fullscreen and flash blurry."
+                  "Jam Mode: when Alacajam is in the main stream, Jamily Flame turns purple and gold and the video gets a soft glow. Switch to another channel and it fades back.",
+                  "Live now cards show your Twitch watch streak for each stream: a gold flame once Twitch counts it, a gray flame with a ring that fills as you watch the 5 minutes, or an amber crossed-out flame if Twitch missed it. Hover for details. Streams you haven\u0027t opened yet get a small green dot on their picture.",
+                  "Raids: when a stream you\u0027re watching raids another channel, Jamily Flame now follows it there, even if Twitch doesn\u0027t move the page itself.",
+                  "Fixed: when a stream ends, Jamily Flame no longer plays its replay as if it were still live. The replay is paused and the stream shows as offline."
               ],
-    "notes_url":  "https://github.com/alacajam/jamily-flame-updates/releases/tag/v1.0.1",
-    "download_url":  "https://github.com/alacajam/jamily-flame-updates/releases/download/v1.0.1/Jamily-Flame-1.0.1-Setup.exe",
-    "sha256":  "fcd6b381d7c46c78c8c7b6b4f26c4ea6c5cf3bc197ba2aac210f8c184a77fd83"
+    "notes_url":  "https://github.com/alacajam/jamily-flame-updates/releases/tag/v1.0.2",
+    "download_url":  "https://github.com/alacajam/jamily-flame-updates/releases/download/v1.0.2/Jamily-Flame-1.0.2-Setup.exe",
+    "sha256":  "d50d8472dd46abc4beaac29e979bf6e7c0ed141203e693d33e70c7d09447c7d8"
 }
