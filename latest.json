@@ -2,15 +2,19 @@
     "schema":  1,
     "app":  "jamily-flame",
     "platform":  "windows",
-    "latest_version":  "1.0.2",
+    "latest_version":  "1.0.3",
     "published":  "2026-12-06",
     "notes":  [
-                  "Jam Mode: when Alacajam is in the main stream, Jamily Flame turns purple and gold and the video gets a soft glow. Switch to another channel and it fades back.",
-                  "Live now cards show your Twitch watch streak for each stream: a gold flame once Twitch counts it, a gray flame with a ring that fills as you watch the 5 minutes, or an amber crossed-out flame if Twitch missed it. Hover for details. Streams you haven\u0027t opened yet get a small green dot on their picture.",
-                  "Raids: when a stream you\u0027re watching raids another channel, Jamily Flame now follows it there, even if Twitch doesn\u0027t move the page itself.",
-                  "Fixed: when a stream ends, Jamily Flame no longer plays its replay as if it were still live. The replay is paused and the stream shows as offline."
+                  "Reunion Community Points: when a streamer has Jamily Reunion open, a button left of Pin shows your rank and points in their community this week (like \"#6 - 1,240 pts\"). Click it for the top 10.",
+                  "Flame badge: other Jamily Flame viewers get a small flame next to their name in chat, and streamers see it in Jamily Reunion too. To make that work, Jamily Flame shares your Twitch username (only the name, never your sign-in) once a day.",
+                  "When Alacajam goes live, a small notice at the top lets you watch him in Main or Second with one click.",
+                  "Live dock: streams that went live in the last 10 minutes show a NEW tag on their picture.",
+                  "Dragging a channel into Main or Second shows its name and picture right away.",
+                  "Raids: the Follow button now has a heart that fills in once the follow goes through, and it follows more reliably.",
+                  "New setting: Auto-queue streak channels (Settings, off by default). Channels you have a Twitch watch streak with go to the end of rotation when they go live, until you\u0027ve watched 5 minutes.",
+                  "Fixed: a channel raided into in the second window no longer shows Twitch\u0027s whole page with its chat squeezed under the video."
               ],
-    "notes_url":  "https://github.com/alacajam/jamily-flame-updates/releases/tag/v1.0.2",
-    "download_url":  "https://github.com/alacajam/jamily-flame-updates/releases/download/v1.0.2/Jamily-Flame-1.0.2-Setup.exe",
-    "sha256":  "d50d8472dd46abc4beaac29e979bf6e7c0ed141203e693d33e70c7d09447c7d8"
+    "notes_url":  "https://github.com/alacajam/jamily-flame-updates/releases/tag/v1.0.3",
+    "download_url":  "https://github.com/alacajam/jamily-flame-updates/releases/download/v1.0.3/Jamily-Flame-1.0.3-Setup.exe",
+    "sha256":  "c7b0523923e26e33fbd014b59bb690ed2e265af491655ab16568ad31cae6e13b"
 }
